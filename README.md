@@ -104,7 +104,7 @@ solutions/
 | 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 73 / 81 | 90% |
 | 🥈 | [@alswlfl29](https://github.com/alswlfl29) | 71 / 81 | 88% |
 | 🥉 | [@JooeonLee](https://github.com/JooeonLee) | 71 / 81 | 88% |
-| 4 | [@babirakkk](https://github.com/babirakkk) | 69 / 81 | 85% |
+| 4 | [@babirakkk](https://github.com/babirakkk) | 70 / 81 | 86% |
 
 ### 📚 주차별 문제
 
@@ -128,7 +128,7 @@ solutions/
 | --- | --- | --- | --- |
 | [백준 10986 · 나머지 합](https://acmicpc.net/problem/10986) | [#387](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/387) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [백준 11062 · 카드 게임](https://acmicpc.net/problem/11062) | [#386](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/386) | 0 | - |
-| [백준 2696 · 중앙값 구하기](https://acmicpc.net/problem/2696) | [#385](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/385) | 3 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29) |
+| [백준 2696 · 중앙값 구하기](https://acmicpc.net/problem/2696) | [#385](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/385) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [백준 3474 · 교수가 된 현우](https://acmicpc.net/problem/3474) | [#389](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/389) | 3 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29) |
 | [백준 7432 · 디스크 트리](https://acmicpc.net/problem/7432) | [#388](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/388) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 
