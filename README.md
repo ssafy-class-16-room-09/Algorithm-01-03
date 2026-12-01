@@ -101,8 +101,8 @@ solutions/
 
 | 순위 | 스터디원 | 푼 문제 | 진행률 |
 | --- | --- | --- | --- |
-| 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 69 / 81 | 85% |
-| 🥈 | [@JooeonLee](https://github.com/JooeonLee) | 68 / 81 | 84% |
+| 🥇 | [@JooeonLee](https://github.com/JooeonLee) | 69 / 81 | 85% |
+| 🥈 | [@Sionparadox](https://github.com/Sionparadox) | 69 / 81 | 85% |
 | 🥉 | [@alswlfl29](https://github.com/alswlfl29) | 67 / 81 | 83% |
 | 4 | [@babirakkk](https://github.com/babirakkk) | 67 / 81 | 83% |
 
@@ -129,7 +129,7 @@ solutions/
 | [백준 10986 · 나머지 합](https://acmicpc.net/problem/10986) | [#387](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/387) | 0 | - |
 | [백준 11062 · 카드 게임](https://acmicpc.net/problem/11062) | [#386](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/386) | 0 | - |
 | [백준 2696 · 중앙값 구하기](https://acmicpc.net/problem/2696) | [#385](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/385) | 1 | [@JooeonLee](https://github.com/JooeonLee) |
-| [백준 3474 · 교수가 된 현우](https://acmicpc.net/problem/3474) | [#389](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/389) | 0 | - |
+| [백준 3474 · 교수가 된 현우](https://acmicpc.net/problem/3474) | [#389](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/389) | 1 | [@JooeonLee](https://github.com/JooeonLee) |
 | [백준 7432 · 디스크 트리](https://acmicpc.net/problem/7432) | [#388](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/388) | 0 | - |
 
 </details>
