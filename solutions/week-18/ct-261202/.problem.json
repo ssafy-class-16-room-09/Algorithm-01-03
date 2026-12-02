@@ -1,0 +1,12 @@
+{
+  "issue": 466,
+  "parentIssue": 461,
+  "week": 18,
+  "platform": "ct",
+  "platformLabel": "코드트리",
+  "number": "261202",
+  "title": "로봇이지나간경로",
+  "url": "https://www.codetree.ai/ko/frequent-problems/hsat/problems/robot-passed-path/description",
+  "difficulty": null,
+  "deadline": null
+}
