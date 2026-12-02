@@ -102,8 +102,8 @@ solutions/
 | 순위 | 스터디원 | 푼 문제 | 진행률 |
 | --- | --- | --- | --- |
 | 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 74 / 86 | 86% |
-| 🥈 | [@babirakkk](https://github.com/babirakkk) | 73 / 86 | 85% |
-| 🥉 | [@alswlfl29](https://github.com/alswlfl29) | 72 / 86 | 84% |
+| 🥈 | [@alswlfl29](https://github.com/alswlfl29) | 73 / 86 | 85% |
+| 🥉 | [@babirakkk](https://github.com/babirakkk) | 73 / 86 | 85% |
 | 4 | [@JooeonLee](https://github.com/JooeonLee) | 72 / 86 | 84% |
 
 ### 📚 주차별 문제
@@ -127,7 +127,7 @@ solutions/
 | 문제 | 이슈 | 제출 | 제출자 |
 | --- | --- | --- | --- |
 | [백준 18809 · Gaaaaaaaaaarden](https://acmicpc.net/problem/18809) | [#431](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/431) | 1 | [@babirakkk](https://github.com/babirakkk) |
-| [백준 20208 · 진우의 민트초코우유](https://acmicpc.net/problem/20208) | [#432](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/432) | 0 | - |
+| [백준 20208 · 진우의 민트초코우유](https://acmicpc.net/problem/20208) | [#432](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/432) | 1 | [@alswlfl29](https://github.com/alswlfl29) |
 | [백준 2811 · 상범이의 우울](https://acmicpc.net/problem/2811) | [#430](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/430) | 0 | - |
 | [백준 3967 · 매직 스타](https://acmicpc.net/problem/3967) | [#428](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/428) | 0 | - |
 | [백준 6987 · 월드컵](https://acmicpc.net/problem/6987) | [#429](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/429) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
