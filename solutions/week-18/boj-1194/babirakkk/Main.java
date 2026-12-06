@@ -40,6 +40,7 @@ public class Main {
 
     int minTime = -1;
     while (!dq.isEmpty()) {
+        
       if (minTime != -1) break; // 이미 탈출구에 도달함 -> 더 이상 탐색할 필요 없음 (라벨 쓰고 싶지 않아서...)
       
       State curr = dq.pollFirst();
@@ -56,16 +57,16 @@ public class Main {
           break;
         }
 
-        if (isKey(map[nr][nc])) { // 현재 칸이 열쇠
-          int keyId = map[nr][nc] - 'a'; // 열쇠 번호
+        int keyId;
+        if ((keyId = getKeyId(map[nr][nc])) != -1) { // 현재 칸이 열쇠인지 확인
           int nKeys = curr.keys | (1 << keyId); // 현재 칸 열쇠 획득 체크
           visited[nr][nc][nKeys] = true; // 현재 칸에서 현재 열쇠가 없을 때와 있을 때 모두 방문 체크
           dq.offerLast(new State(nr, nc, nKeys, curr.time + 1));
           continue;
         }
 
-        if (isDoor(map[nr][nc])) { // 현재 칸이 문
-          int doorId = map[nr][nc] - 'A';
+        int doorId;
+        if ((doorId = getDoorId(map[nr][nc])) != -1) { // 현재 칸이 문인지 확인
           if ((curr.keys & (1 << doorId)) == 0) continue; // 문에 대응하는 열쇠가 없음 -> 이동 불가능
         }
         dq.offerLast(new State(nr, nc, curr.keys, curr.time + 1));
@@ -75,13 +76,13 @@ public class Main {
     System.out.println(minTime);
   }
 
-  private static boolean isDoor(char c) { // 현재 칸이 A ~ F이면 문
+  private static int getDoorId(char c) { // 현재 칸이 A ~ F이면 문
     int ch = c - 'A';
-    return ch >= 0 && ch < 6;
+    return (ch >= 0 && ch < 6) ? ch : -1;
   }
 
-  private static boolean isKey(char c) { // 현재 칸이 a ~ f이면 열쇠
+  private static int getKeyId(char c) { // 현재 칸이 a ~ f이면 열쇠
     int ch = c - 'a';
-    return ch >= 0 && ch < 6;
+    return (ch >= 0 && ch < 6) ? ch : -1;
   }
 }
