@@ -95,16 +95,16 @@ solutions/
 
 <!-- algo-study:board:start -->
 
-> 마지막 갱신: 2026-12-02 · 등록된 문제 86개
+> 마지막 갱신: 2026-12-11 · 등록된 문제 91개
 
 ### 🏆 제출 순위
 
 | 순위 | 스터디원 | 푼 문제 | 진행률 |
 | --- | --- | --- | --- |
-| 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 78 / 86 | 91% |
-| 🥈 | [@alswlfl29](https://github.com/alswlfl29) | 76 / 86 | 88% |
-| 🥉 | [@babirakkk](https://github.com/babirakkk) | 76 / 86 | 88% |
-| 4 | [@JooeonLee](https://github.com/JooeonLee) | 76 / 86 | 88% |
+| 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 78 / 91 | 86% |
+| 🥈 | [@alswlfl29](https://github.com/alswlfl29) | 76 / 91 | 84% |
+| 🥉 | [@babirakkk](https://github.com/babirakkk) | 76 / 91 | 84% |
+| 4 | [@JooeonLee](https://github.com/JooeonLee) | 76 / 91 | 84% |
 
 ### 📚 주차별 문제
 
@@ -122,15 +122,20 @@ solutions/
 </details>
 
 <details>
-<summary><b>week-17</b> (5문제)</summary>
+<summary><b>week-17</b> (10문제)</summary>
 
 | 문제 | 이슈 | 제출 | 제출자 |
 | --- | --- | --- | --- |
+| [백준 11559 · Puyo Puyo](https://acmicpc.net/problem/11559) | [#491](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/491) | 0 | - |
+| [백준 16137 · 견우와 직녀](https://acmicpc.net/problem/16137) | [#488](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/488) | 0 | - |
+| [백준 16235 · 나무 재테크](https://acmicpc.net/problem/16235) | [#489](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/489) | 0 | - |
 | [백준 18809 · Gaaaaaaaaaarden](https://acmicpc.net/problem/18809) | [#431](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/431) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [백준 20208 · 진우의 민트초코우유](https://acmicpc.net/problem/20208) | [#432](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/432) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [백준 2811 · 상범이의 우울](https://acmicpc.net/problem/2811) | [#430](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/430) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [백준 3967 · 매직 스타](https://acmicpc.net/problem/3967) | [#428](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/428) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [백준 6987 · 월드컵](https://acmicpc.net/problem/6987) | [#429](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/429) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
+| [코드트리 26121101 · 출퇴근길](https://www.codetree.ai/ko/frequent-problems/hsat/problems/commute/description) | [#490](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/490) | 0 | - |
+| [코드트리 26121102 · 외판원 순회 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-traveling-salesman-problem-2/description) | [#492](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/492) | 0 | - |
 
 </details>
 
