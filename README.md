@@ -109,19 +109,27 @@ solutions/
 ### 📚 주차별 문제
 
 <details open>
-<summary><b>week-18</b> (10문제)</summary>
+<summary><b>week-19</b> (5문제)</summary>
 
 | 문제 | 이슈 | 제출 | 제출자 |
 | --- | --- | --- | --- |
-| [백준 11559 · Puyo Puyo](https://acmicpc.net/problem/11559) | [#496](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/496) | 0 | - |
+| [백준 11559 · Puyo Puyo](https://acmicpc.net/problem/11559) | [#501](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/501) | 0 | - |
+| [백준 16137 · 견우와 직녀](https://acmicpc.net/problem/16137) | [#498](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/498) | 0 | - |
+| [백준 16235 · 나무 재테크](https://acmicpc.net/problem/16235) | [#499](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/499) | 0 | - |
+| [코드트리 26121101 · 출퇴근길](https://www.codetree.ai/ko/frequent-problems/hsat/problems/commute/description) | [#500](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/500) | 0 | - |
+| [코드트리 26121102 · 외판원 순회 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-traveling-salesman-problem-2/description) | [#502](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/502) | 0 | - |
+
+</details>
+
+<details>
+<summary><b>week-18</b> (5문제)</summary>
+
+| 문제 | 이슈 | 제출 | 제출자 |
+| --- | --- | --- | --- |
 | [백준 1194 · 달이 차오른다, 가자.](https://acmicpc.net/problem/1194) | [#464](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/464) | 0 | - |
-| [백준 16137 · 견우와 직녀](https://acmicpc.net/problem/16137) | [#493](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/493) | 0 | - |
-| [백준 16235 · 나무 재테크](https://acmicpc.net/problem/16235) | [#494](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/494) | 0 | - |
 | [백준 17490 · 일감호에 다리 놓기](https://acmicpc.net/problem/17490) | [#465](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/465) | 0 | - |
 | [백준 2206 · 벽 부수고 이동하기](https://acmicpc.net/problem/2206) | [#463](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/463) | 0 | - |
 | [코드트리 261202 · 로봇이지나간경로](https://www.codetree.ai/ko/frequent-problems/hsat/problems/robot-passed-path/description) | [#466](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/466) | 0 | - |
-| [코드트리 26121101 · 출퇴근길](https://www.codetree.ai/ko/frequent-problems/hsat/problems/commute/description) | [#495](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/495) | 0 | - |
-| [코드트리 26121102 · 외판원 순회 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-traveling-salesman-problem-2/description) | [#497](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/497) | 0 | - |
 | [프로그래머스 250136 · [PCCP 기출문제] 2번 / 석유 시추](https://school.programmers.co.kr/learn/courses/30/lessons/250136) | [#462](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/462) | 0 | - |
 
 </details>
