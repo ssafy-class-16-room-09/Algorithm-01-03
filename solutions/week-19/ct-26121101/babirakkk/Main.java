@@ -3,9 +3,7 @@ import java.io.*;
 
 public class Main {
 
-    static ArrayList<Integer>[] edges;
-    static ArrayDeque<Integer> dq = new ArrayDeque<>();
-    static boolean[][] visited;
+    static int[] way;
     static int n, m;
 
     public static void main(String[] args) throws IOException {
@@ -14,12 +12,12 @@ public class Main {
         n = Integer.parseInt(st.nextToken());
         m = Integer.parseInt(st.nextToken());
 
-        boolean[] wayToWork = new boolean[n + 1];
-        boolean[] wayHome = new boolean[n + 1];
-        edges = new ArrayList[n + 1];
-        visited = new boolean[n + 1][n + 1];
+        way = new int[n + 1];
+        ArrayList<Integer>[] edges = new ArrayList[n + 1];
+        ArrayList<Integer>[] revEdges = new ArrayList[n + 1];
         for (int i = 1; i <= n; i++) {
             edges[i] = new ArrayList<>();
+            revEdges[i] = new ArrayList<>();
         }
 
         for (int i = 0; i < m; i++) {
@@ -27,20 +25,22 @@ public class Main {
             int s = Integer.parseInt(st.nextToken());
             int e = Integer.parseInt(st.nextToken());
             edges[s].add(e);
+            revEdges[e].add(s);
         }
 
         st = new StringTokenizer(br.readLine());
         int departure = Integer.parseInt(st.nextToken());
         int destination = Integer.parseInt(st.nextToken());
 
-        dfs(departure, destination, wayToWork);
-        initializeVisited();
-        dfs(destination, departure, wayHome);
+        bfs(departure, destination, edges);
+        bfs(destination, -1, revEdges); // 출근길에는 집 들렀다 다시 가도 됨
+        bfs(destination, departure, edges);              
+        bfs(departure, -1, revEdges); // 퇴근길에도 회사 들렀다 다시 가도 됨          
 
         int count = 0;
         for (int i = 1; i <= n; i++) {
             if (i == departure || i == destination) continue;
-            if (wayToWork[i] && wayHome[i]) {
+            if (way[i] == 4) {
                 count++;
             }
         }
@@ -49,28 +49,20 @@ public class Main {
         br.close();
     }
 
-    private static void dfs(int curr, int dest, boolean[] way) {
-        if (curr == dest) {
-            while (!dq.isEmpty()) {
-                way[dq.pollFirst()] = true; // 지나온 경로에 있는 노드들을 모두 방문 처리
+    private static void bfs(int start, int end, ArrayList<Integer>[] e) {
+        ArrayDeque<Integer> dq = new ArrayDeque<>();
+        dq.offerLast(start);
+        boolean[] visited = new boolean[n + 1];
+        visited[start] = true;
+
+        while (!dq.isEmpty()) {
+            int curr = dq.pollFirst();
+            for (int next : e[curr]) {
+                if (visited[next] || next == end) continue;
+                visited[next] = true;
+                way[next]++;
+                dq.offerLast(next);
             }
-            return;
-        }
-
-        for (int next : edges[curr]) {
-            if (visited[curr][next]) continue;
-
-            visited[curr][next] = true;
-            dq.offerLast(next);
-            dfs(next, dest, way);
-            // if (!dq.isEmpty() && dq.getLast() == next) dq.pollLast(); // 목적지에 도달하지 못해서 큐에 여전히 남아있는 경우 직접 제거
-            // visited[curr][next] = false;
-        }
-    }
-
-    private static void initializeVisited() {
-        for (int i = 1; i <= n; i++) {
-            Arrays.fill(visited[i], false);
         }
     }
 }
