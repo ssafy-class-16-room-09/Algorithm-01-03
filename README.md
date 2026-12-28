@@ -101,7 +101,7 @@ solutions/
 
 | 순위 | 스터디원 | 푼 문제 | 진행률 |
 | --- | --- | --- | --- |
-| 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 79 / 96 | 82% |
+| 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 80 / 96 | 83% |
 | 🥈 | [@alswlfl29](https://github.com/alswlfl29) | 76 / 96 | 79% |
 | 🥉 | [@babirakkk](https://github.com/babirakkk) | 76 / 96 | 79% |
 | 4 | [@JooeonLee](https://github.com/JooeonLee) | 76 / 96 | 79% |
@@ -140,7 +140,7 @@ solutions/
 | 문제 | 이슈 | 제출 | 제출자 |
 | --- | --- | --- | --- |
 | [백준 1194 · 달이 차오른다, 가자.](https://acmicpc.net/problem/1194) | [#464](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/464) | 0 | - |
-| [백준 17490 · 일감호에 다리 놓기](https://acmicpc.net/problem/17490) | [#465](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/465) | 0 | - |
+| [백준 17490 · 일감호에 다리 놓기](https://acmicpc.net/problem/17490) | [#465](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/465) | 1 | [@Sionparadox](https://github.com/Sionparadox) |
 | [백준 2206 · 벽 부수고 이동하기](https://acmicpc.net/problem/2206) | [#463](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/463) | 0 | - |
 | [코드트리 261202 · 로봇이지나간경로](https://www.codetree.ai/ko/frequent-problems/hsat/problems/robot-passed-path/description) | [#466](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/466) | 0 | - |
 | [프로그래머스 250136 · [PCCP 기출문제] 2번 / 석유 시추](https://school.programmers.co.kr/learn/courses/30/lessons/250136) | [#462](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/462) | 1 | [@Sionparadox](https://github.com/Sionparadox) |
