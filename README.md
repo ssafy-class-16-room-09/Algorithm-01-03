@@ -95,20 +95,33 @@ solutions/
 
 <!-- algo-study:board:start -->
 
-> 마지막 갱신: 2026-12-13 · 등록된 문제 91개
+> 마지막 갱신: 2026-12-28 · 등록된 문제 96개
 
 ### 🏆 제출 순위
 
 | 순위 | 스터디원 | 푼 문제 | 진행률 |
 | --- | --- | --- | --- |
-| 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 78 / 91 | 86% |
-| 🥈 | [@alswlfl29](https://github.com/alswlfl29) | 76 / 91 | 84% |
-| 🥉 | [@babirakkk](https://github.com/babirakkk) | 76 / 91 | 84% |
-| 4 | [@JooeonLee](https://github.com/JooeonLee) | 76 / 91 | 84% |
+| 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 78 / 96 | 81% |
+| 🥈 | [@alswlfl29](https://github.com/alswlfl29) | 76 / 96 | 79% |
+| 🥉 | [@babirakkk](https://github.com/babirakkk) | 76 / 96 | 79% |
+| 4 | [@JooeonLee](https://github.com/JooeonLee) | 76 / 96 | 79% |
 
 ### 📚 주차별 문제
 
 <details open>
+<summary><b>week-20</b> (5문제)</summary>
+
+| 문제 | 이슈 | 제출 | 제출자 |
+| --- | --- | --- | --- |
+| [백준 15961 · 회전 초밥](https://acmicpc.net/problem/15961) | [#530](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/530) | 0 | - |
+| [백준 16197 · 두 동전](https://acmicpc.net/problem/16197) | [#531](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/531) | 0 | - |
+| [백준 16985 · Maaaaaaaaaze](https://acmicpc.net/problem/16985) | [#532](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/532) | 0 | - |
+| [백준 2023 · 신기한 소수](https://acmicpc.net/problem/2023) | [#533](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/533) | 0 | - |
+| [백준 28325 · 호숫가의 개미굴](https://acmicpc.net/problem/28325) | [#529](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/529) | 0 | - |
+
+</details>
+
+<details>
 <summary><b>week-19</b> (5문제)</summary>
 
 | 문제 | 이슈 | 제출 | 제출자 |
