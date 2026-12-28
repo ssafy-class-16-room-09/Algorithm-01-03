@@ -46,7 +46,10 @@ public class Main {
                 int nm = (cm | (1 << i));
                 if (dp[nm][i] != MAX_INT) continue;
                 
-                dp[nm][i] = Math.min(dp[nm][i], dp[cm][j] + map[j][i]);
+                for (int j = 0; j < n; j++) {
+                    if (i == j) continue;
+                    dp[nm][i] = Math.min(dp[nm][i], dp[cm][j] + map[j][i]);
+                }
                 dq.offerLast(new State(i, nm));
             }
         }
