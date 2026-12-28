@@ -104,7 +104,7 @@ solutions/
 | 🥇 | [@Sionparadox](https://github.com/Sionparadox) | 81 / 96 | 84% |
 | 🥈 | [@alswlfl29](https://github.com/alswlfl29) | 80 / 96 | 83% |
 | 🥉 | [@babirakkk](https://github.com/babirakkk) | 80 / 96 | 83% |
-| 4 | [@JooeonLee](https://github.com/JooeonLee) | 79 / 96 | 82% |
+| 4 | [@JooeonLee](https://github.com/JooeonLee) | 80 / 96 | 83% |
 
 ### 📚 주차별 문제
 
@@ -139,7 +139,7 @@ solutions/
 
 | 문제 | 이슈 | 제출 | 제출자 |
 | --- | --- | --- | --- |
-| [백준 1194 · 달이 차오른다, 가자.](https://acmicpc.net/problem/1194) | [#464](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/464) | 2 | [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
+| [백준 1194 · 달이 차오른다, 가자.](https://acmicpc.net/problem/1194) | [#464](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/464) | 3 | [@JooeonLee](https://github.com/JooeonLee), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [백준 17490 · 일감호에 다리 놓기](https://acmicpc.net/problem/17490) | [#465](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/465) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [백준 2206 · 벽 부수고 이동하기](https://acmicpc.net/problem/2206) | [#463](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/463) | 4 | [@JooeonLee](https://github.com/JooeonLee), [@Sionparadox](https://github.com/Sionparadox), [@alswlfl29](https://github.com/alswlfl29), [@babirakkk](https://github.com/babirakkk) |
 | [코드트리 261202 · 로봇이지나간경로](https://www.codetree.ai/ko/frequent-problems/hsat/problems/robot-passed-path/description) | [#466](https://github.com/ssafy-class-16-room-09/Algorithm-01-03/issues/466) | 0 | - |
